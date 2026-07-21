@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/hiracanous/crypto-tracker/build/cmake_install.cmake",
+		"/home/hiracanous/crypto-tracker/build/_deps/glfw-build/cmake_install.cmake",
+		"/home/hiracanous/crypto-tracker/build/_deps/glfw-build/src/cmake_install.cmake",
+		"/home/hiracanous/crypto-tracker/build/_deps/json-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
